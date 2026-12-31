@@ -1,2 +1,20 @@
-# Data_Analytics_portfolio
-A collection of my Data Analytics projects and assignments using Excel, SQL, Power BI, and Tableau. Showcasing my skills in data cleaning, data analysis, visualization, dashboard creation, and generating meaningful business insights.
+Excel Sales Dashboard Project
+
+Tools Used: Microsoft Excel, Pivot Tables, Power Query, Power Pivot.
+
+Project Overview
+
+Created an interactive sales dashboard to analyze sales performance, product categories, customer segments, and shipping modes.
+
+Key Skills
+
+- Data Cleaning
+- Data Analysis
+- Pivot Tables
+- Power Query
+- Interactive Dashboards
+- Data Visualization
+
+Objective
+
+To analyze sales data and generate meaningful business insights through interactive Excel dashboards.
